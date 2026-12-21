@@ -16,7 +16,7 @@ jobs:
 
       - name: Count PRs and rewrite badges
         env:
-          GH_TOKEN: ${{ secrets.PR_COUNT_TOKEN }}
+          GH_TOKEN: ${{ secrets.PR_COUNT_TOKENS}}
         run: |
           count() {
             gh api -X GET search/issues \
